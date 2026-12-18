@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "seed": 46,
+  "operations_per_hash": 5000,
+  "hash_functions": 2,
+  "trace_sha256": "17c0e864529c5b58aa4bbc1428a6a9301e3600b7685a61dd6135bd5ca10ec6c2"
+}

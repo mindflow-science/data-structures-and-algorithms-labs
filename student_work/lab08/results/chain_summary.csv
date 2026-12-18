@@ -1,0 +1,3 @@
+hash,records,unique,duplicates,buckets,alpha,max_chain,empty
+poly_hash,100000,10000,90000,512,19.53125,46,26
+bad_hash,100000,10000,90000,512,19.53125,10000,511
